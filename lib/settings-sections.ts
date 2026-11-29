@@ -4,5 +4,6 @@ export const settingsSections = {
   dashboard: "dashboard-preferences",
   calendar: "calendar",
   dataExport: "data-export",
+  dataImport: "data-import",
   security: "security",
 } as const;

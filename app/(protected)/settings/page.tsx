@@ -16,6 +16,7 @@ import { DisplayNameForm } from "@/components/auth/display-name-form";
 import { SetupTutorial } from "@/components/onboarding/setup-tutorial";
 import { InstallApp } from "@/components/install-app";
 import { DataExport } from "@/components/settings/data-export";
+import { DataImport } from "@/components/settings/data-import";
 import { StorageUsage } from "@/components/attachments/storage-usage";
 import { headers } from "next/headers";
 import { getAuth } from "@/lib/auth/server";
@@ -132,6 +133,7 @@ export default async function SettingsPage({
       <DashboardPreferences lists={lists} />
       <CalendarFeedSettings initial={calendar} lists={lists} />
       <DataExport />
+      <DataImport />
       <section
         id="storage"
         className="panel scroll-mt-6 space-y-3 p-6"

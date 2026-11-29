@@ -48,7 +48,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>Notes &amp; files</h3>
-      <p>Keep notes and attachments with each entry. Export your data as a ZIP or a readable PDF report.</p>
+      <p>Keep notes and attachments with each entry. Export your data as a ZIP or a readable PDF report, and import a ZIP export into another account or instance.</p>
     </td>
     <td width="50%" valign="top">
       <h3>Calendar subscription</h3>

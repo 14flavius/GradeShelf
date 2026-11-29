@@ -332,6 +332,29 @@ const en = {
   exportFailed:
     "Could not complete the export. Please try again. If the problem persists, ask the operator to check the stored attachments.",
   exportBusy: "An export is already running or the server is busy. Please try again shortly.",
+  dataImport: "Import data",
+  dataImportHelp:
+    "Add the lists from a GradeShelf ZIP export to this account, for example after moving to another instance.",
+  importFile: "ZIP export",
+  importStart: "Import",
+  importRunning: "Importing …",
+  importWait: "Keep this page open until the import is finished.",
+  importDone: "Imported {lists} lists with {entries} entries and {attachments} attachments.",
+  importNotes:
+    "Existing lists stay unchanged; importing twice creates copies. Grade types with the same name are reused. Profile, language, calendar subscription and sign-in settings are not imported.",
+  importChooseFile: "Choose a ZIP export first.",
+  importInvalidArchive: "This file is not a GradeShelf ZIP export.",
+  importUnsupportedVersion:
+    "This export was created by a different GradeShelf version. Export again from GradeShelf 1.3 or later.",
+  importInvalidData: "The export is incomplete or inconsistent. Nothing was imported.",
+  importEmpty: "The export contains no grade lists.",
+  importTooLarge: "The file is too large to import.",
+  importAttachmentInvalid: "An attachment in the export is missing or not a supported file.",
+  importAttachmentLimit:
+    "The export contains attachments above this instance's upload limits. Ask the operator to raise the limits.",
+  importQuota: "Not enough attachment storage left for this import.",
+  importBusy: "Another import is running. Please try again shortly.",
+  importFailed: "The import could not be completed. Nothing was changed.",
   tutorialWelcome: "A little setup. A clear overview.",
   tutorialWelcomeHelp:
     "Build your grade list, add your subjects and decide how grades are weighted. We’ll guide you through it.",
@@ -1108,6 +1131,30 @@ const de: Messages = {
     "Der Export konnte nicht vollständig erstellt werden. Versuche es erneut. Bleibt das Problem bestehen, bitte den Betreiber, die gespeicherten Anhänge zu prüfen.",
   exportBusy:
     "Ein Export läuft bereits oder der Server ist ausgelastet. Versuche es gleich erneut.",
+  dataImport: "Daten importieren",
+  dataImportHelp:
+    "Füge die Listen aus einem GradeShelf-ZIP-Export zu diesem Konto hinzu, zum Beispiel nach einem Umzug auf eine andere Instanz.",
+  importFile: "ZIP-Export",
+  importStart: "Importieren",
+  importRunning: "Wird importiert …",
+  importWait: "Lass diese Seite geöffnet, bis der Import abgeschlossen ist.",
+  importDone: "{lists} Listen mit {entries} Einträgen und {attachments} Anhängen importiert.",
+  importNotes:
+    "Bestehende Listen bleiben unverändert; ein zweiter Import legt Kopien an. Gleichnamige Notenarten werden wiederverwendet. Profil, Sprache, Kalender-Abo und Anmeldeeinstellungen werden nicht importiert.",
+  importChooseFile: "Wähle zuerst einen ZIP-Export aus.",
+  importInvalidArchive: "Diese Datei ist kein GradeShelf-ZIP-Export.",
+  importUnsupportedVersion:
+    "Dieser Export stammt aus einer anderen GradeShelf-Version. Exportiere erneut aus GradeShelf 1.3 oder neuer.",
+  importInvalidData:
+    "Der Export ist unvollständig oder widersprüchlich. Es wurde nichts importiert.",
+  importEmpty: "Der Export enthält keine Notenlisten.",
+  importTooLarge: "Die Datei ist zu groß für einen Import.",
+  importAttachmentInvalid: "Ein Anhang im Export fehlt oder ist kein unterstütztes Dateiformat.",
+  importAttachmentLimit:
+    "Der Export enthält Anhänge über den Upload-Grenzen dieser Instanz. Bitte den Betreiber, die Grenzen anzuheben.",
+  importQuota: "Für diesen Import ist nicht genug Speicher für Anhänge frei.",
+  importBusy: "Ein anderer Import läuft gerade. Versuche es gleich erneut.",
+  importFailed: "Der Import konnte nicht abgeschlossen werden. Es wurde nichts geändert.",
   tutorialWelcome: "Kurz einrichten. Klar durchblicken.",
   tutorialWelcomeHelp:
     "Lege deine Notenliste an, ergänze Fächer und bestimme die Gewichtung deiner Noten. Wir führen dich durch die Einrichtung.",
