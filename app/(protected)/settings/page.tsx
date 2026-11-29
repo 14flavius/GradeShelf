@@ -17,6 +17,7 @@ import { SetupTutorial } from "@/components/onboarding/setup-tutorial";
 import { InstallApp } from "@/components/install-app";
 import { DataExport } from "@/components/settings/data-export";
 import { DataImport } from "@/components/settings/data-import";
+import { ClearData } from "@/components/settings/clear-data";
 import { StorageUsage } from "@/components/attachments/storage-usage";
 import { headers } from "next/headers";
 import { getAuth } from "@/lib/auth/server";
@@ -156,6 +157,7 @@ export default async function SettingsPage({
         </div>
         <SetupTutorial userId={user.id} availableTypes={types} replay />
       </section>
+      <ClearData />
     </div>
   );
 }

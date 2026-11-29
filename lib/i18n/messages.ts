@@ -355,6 +355,16 @@ const en = {
   importQuota: "Not enough attachment storage left for this import.",
   importBusy: "Another import is running. Please try again shortly.",
   importFailed: "The import could not be completed. Nothing was changed.",
+  clearData: "Delete all grade data",
+  clearDataHelp:
+    "Permanently deletes all grade lists, including archived ones, with their subjects, grades, notes, attachments and grade types. Your account, sign-in, 2FA, language and calendar link stay. Export your data first if you might need it.",
+  clearDataButton: "Delete all data …",
+  clearDataConfirm:
+    "All your grade lists, grades, notes, attachments and grade types will be deleted. This cannot be undone.",
+  clearDataSubmit: "Delete everything",
+  clearDataRunning: "Deleting …",
+  clearDataDone: "All grade data has been deleted.",
+  clearDataFailed: "The data could not be deleted. Nothing was changed.",
   tutorialWelcome: "A little setup. A clear overview.",
   tutorialWelcomeHelp:
     "Build your grade list, add your subjects and decide how grades are weighted. We’ll guide you through it.",
@@ -1155,6 +1165,16 @@ const de: Messages = {
   importQuota: "Für diesen Import ist nicht genug Speicher für Anhänge frei.",
   importBusy: "Ein anderer Import läuft gerade. Versuche es gleich erneut.",
   importFailed: "Der Import konnte nicht abgeschlossen werden. Es wurde nichts geändert.",
+  clearData: "Alle Notendaten löschen",
+  clearDataHelp:
+    "Löscht dauerhaft alle Notenlisten, auch archivierte, mit ihren Fächern, Noten, Notizen, Anhängen und Notenarten. Dein Konto, die Anmeldung, 2FA, Sprache und Kalender-Link bleiben erhalten. Exportiere deine Daten vorher, falls du sie noch brauchst.",
+  clearDataButton: "Alle Daten löschen …",
+  clearDataConfirm:
+    "Alle deine Notenlisten, Noten, Notizen, Anhänge und Notenarten werden gelöscht. Das lässt sich nicht rückgängig machen.",
+  clearDataSubmit: "Alles löschen",
+  clearDataRunning: "Wird gelöscht …",
+  clearDataDone: "Alle Notendaten wurden gelöscht.",
+  clearDataFailed: "Die Daten konnten nicht gelöscht werden. Es wurde nichts geändert.",
   tutorialWelcome: "Kurz einrichten. Klar durchblicken.",
   tutorialWelcomeHelp:
     "Lege deine Notenliste an, ergänze Fächer und bestimme die Gewichtung deiner Noten. Wir führen dich durch die Einrichtung.",
